@@ -1,0 +1,15 @@
+# Secrets and exported configurations
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*backup*.xml
+*config*.xml
+secrets/
+backups/
+*.qcow2
+*.raw
+*.vma
